@@ -1,0 +1,96 @@
+---
+import Base from '../layouts/Base.astro';
+import SoldCard from '../components/SoldCard.astro';
+import { getSoldStock, soldCategories, soldMakes, SOLD_COUNT } from '../lib/sold';
+import { dealerSchema } from '../lib/schema';
+
+const sold = getSoldStock();
+const makes = soldMakes(sold);
+const categories = soldCategories(sold);
+---
+<Base
+  title="Sold Stock | Peters Prestige Autohaus, Brisbane"
+  description={`Sold prestige, classic and supercars from Peters Prestige Autohaus in Darra, Brisbane QLD 4076. Browse ${SOLD_COUNT} vehicles bought and sold Australia-wide.`}
+  schema={dealerSchema}
+>
+  <section class="section sold-page">
+    <div class="wrap">
+      <p class="eyebrow">Track record</p>
+      <h1>Sold stock</h1>
+      <p class="lead">
+        <span class="stat-num">{SOLD_COUNT}</span> prestige, classic and performance cars that have passed through Peters Prestige Autohaus.
+        Filter by make or category, then enquire if you are looking for something similar.
+      </p>
+
+      <form class="filters" id="sold-filters">
+        <div class="field">
+          <label for="sold-make">Make</label>
+          <select id="sold-make" name="make">
+            <option value="">All makes</option>
+            {makes.map(make => <option value={make}>{make}</option>)}
+          </select>
+        </div>
+        <div class="field">
+          <label for="sold-category">Category</label>
+          <select id="sold-category" name="category">
+            <option value="">All categories</option>
+            {categories.map(category => <option value={category}>{category}</option>)}
+          </select>
+        </div>
+        <p class="count" id="sold-count" aria-live="polite">
+          Showing <span class="stat-num">{SOLD_COUNT}</span> of <span class="stat-num">{SOLD_COUNT}</span>
+        </p>
+      </form>
+
+      <div class="grid" id="sold-grid">
+        {sold.map(car => <SoldCard car={car} />)}
+      </div>
+      <p class="empty" id="sold-empty" hidden>No sold vehicles match those filters. Try another make or category.</p>
+    </div>
+  </section>
+</Base>
+<script>
+  const form = document.getElementById('sold-filters');
+  const grid = document.getElementById('sold-grid');
+  const count = document.getElementById('sold-count');
+  const empty = document.getElementById('sold-empty');
+  if (form instanceof HTMLFormElement && grid && count && empty) {
+    const cards = [...grid.querySelectorAll<HTMLElement>('.sold-card')];
+    const apply = () => {
+      const make = (form.elements.namedItem('make') as HTMLSelectElement).value;
+      const category = (form.elements.namedItem('category') as HTMLSelectElement).value;
+      let shown = 0;
+      cards.forEach(card => {
+        const match = (!make || card.dataset.make === make) && (!category || card.dataset.category === category);
+        card.hidden = !match;
+        if (match) shown += 1;
+      });
+      count.innerHTML = `Showing <span class="stat-num">${shown}</span> of <span class="stat-num">${cards.length}</span>`;
+      empty.hidden = shown !== 0;
+    };
+    form.addEventListener('change', apply);
+    form.addEventListener('submit', event => event.preventDefault());
+  }
+</script>
+<style>
+.sold-page h1{margin-bottom:16px}
+.lead{max-width:62ch;color:var(--ink-2);margin:0 0 32px}
+.filters{
+  display:grid;grid-template-columns:minmax(180px,240px) minmax(180px,240px) 1fr;
+  gap:16px 20px;align-items:end;margin:0 0 28px;padding:20px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);
+}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font:500 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.field select{
+  font:400 16px/1.4 var(--sans);color:var(--ink);background:#fff;border:1px solid var(--line);
+  padding:12px;width:100%;border-radius:0;
+}
+.count{margin:0;justify-self:end;color:var(--ink-2);font-variant-numeric:lining-nums tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.empty{margin:28px 0 0;color:var(--muted)}
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:700px){
+  .filters,.grid{grid-template-columns:1fr}
+  .count{justify-self:start}
+}
+</style>
