@@ -1,13 +1,25 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap');
 :root{
   --ivory:#f6f2ea; --paper:#fbf9f4; --ink:#141412; --ink-2:#3b3a36; --muted:#6d6a62; --line:#dcd6c9;
   --accent:#1f4d3a; --accent-ink:#ffffff;
-  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+  --serif:'Source Serif 4',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
   --max:1240px; --pad:clamp(20px,4vw,48px);
 }
-*{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--ivory);color:var(--ink);font:400 16px/1.65 var(--sans)}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
+*{box-sizing:border-box}
+html{
+  -webkit-text-size-adjust:100%;
+  font-variant-numeric:lining-nums;
+  font-feature-settings:"lnum" 1, "onum" 0;
+}
+html, body, * {
+  font-variant-numeric: lining-nums !important;
+  font-feature-settings: "lnum" 1, "onum" 0;
+}
+body,h1,h2,h3,h4,h5,h6,p,a,span,li,dt,dd,label,button,input,select,textarea,figcaption,em,i,cite,address,blockquote{
+  font-style:normal;
+}
+body{margin:0;background:var(--ivory);color:var(--ink);font:400 16px/1.65 var(--sans);font-variant-numeric:lining-nums}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em;font-variant-numeric:lining-nums}
 h1{font-size:clamp(40px,6vw,76px)} h2{font-size:clamp(30px,4vw,46px)} h3{font-size:24px}
 a{color:inherit} img{max-width:100%;display:block}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
@@ -25,3 +37,8 @@ a{color:inherit} img{max-width:100%;display:block}
 .r-3x4{aspect-ratio:3/4}
 .r-3x4 img{object-position:center 30%}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.stat-num, .stat-figure, .price, .how-grid span, .k, .progress li, .legal, time, .count, dd{
+  font-variant-numeric:lining-nums tabular-nums !important;
+  font-feature-settings:"lnum" 1, "tnum" 1, "onum" 0;
+}
+[hidden]{display:none !important}

@@ -5,7 +5,7 @@ import { getStock } from '../lib/stock';
 import { SAMPLE_SHOTS } from '../lib/sample-photos';
 const stock = (await getStock()).filter(c => c.status !== 'sold');
 ---
-<Base title="Current Stock | Peters Prestige Autohaus" description="Current prestige, classic and supercar stock from Peters Prestige Autohaus, Brisbane. Delivered Australia-wide.">
+<Base title="Current Stock | Peters Prestige Autohaus" description="Current prestige, classic and supercar stock from Peters Prestige Autohaus in Darra, Brisbane QLD 4076. Delivered Australia-wide.">
   <section class="section"><div class="wrap">
     <p class="eyebrow">Stock</p><h1>Current stock</h1>
     {stock.some(c => c.isSample) && <p><span class="sample-badge">SAMPLE</span> Sample listings until the stock register is connected.</p>}

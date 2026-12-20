@@ -14,11 +14,15 @@ const canonical = new URL(Astro.url.pathname, SITE.url).href;
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />
   <meta property="og:type" content="website" /><meta property="og:site_name" content={SITE.name} />
   <meta property="og:title" content={title} /><meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} /><meta property="og:locale" content="en_AU" />
+  <meta property="og:image" content={`${SITE.url}/images/hero-testarossa-hillside.webp`} />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="geo.region" content="AU-QLD" />
+  <meta name="geo.placename" content="Darra, Brisbane, QLD 4076" />
   {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
 </head>
 <body>

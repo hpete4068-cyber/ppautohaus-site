@@ -6,7 +6,7 @@ export const SITE = {
   url: 'https://ppautohaus.com.au',
   phone: '+61 467 067 535',
   phoneHref: 'tel:+61467067535',
-  email: 'admin@ppautohaus.com.au',
+  email: 'harry@ppautohaus.com.au',
   // Visible only on /contact.
   address: { street: '6/38 Limestone St', locality: 'Darra', region: 'QLD', postcode: '4076', country: 'AU' },
   storageUrl: 'https://ppaautostorage.com.au/',

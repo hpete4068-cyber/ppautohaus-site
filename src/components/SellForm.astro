@@ -154,7 +154,7 @@ const states = ['QLD', 'NSW', 'VIC', 'SA', 'WA', 'TAS', 'NT', 'ACT'];
     <p data-photo-followup hidden>Your photos stayed on this device. Email them to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> and mention your name.</p>
   </div>
 
-  <p class="trust">{SITE.legalName} · Licence No. {SITE.licenceNumber} · <a href="#sold">Cars we've sold</a></p>
+  <p class="trust">{SITE.legalName} · Licence No. <span class="stat-num">{SITE.licenceNumber}</span> · <a href="/sold">Cars we have sold</a></p>
 
   <div class="hp" aria-hidden="true">
     <label>Company website <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
@@ -187,7 +187,7 @@ const states = ['QLD', 'NSW', 'VIC', 'SA', 'WA', 'TAS', 'NT', 'ACT'];
 .toggle label:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:-2px}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .field{display:flex;flex-direction:column;gap:6px;margin:0 0 14px;font:500 13px var(--sans)}
-.field input,.field select,.field textarea{font:400 16px/1.4 var(--sans);color:var(--ink);background:#fff;border:1px solid var(--line);padding:12px 12px;width:100%;border-radius:0}
+.field input,.field select,.field textarea{font:400 16px/1.4 var(--sans);color:var(--ink);background:#fff;border:1px solid var(--line);padding:12px 12px;width:100%;border-radius:0;font-variant-numeric:lining-nums tabular-nums}
 .field textarea{resize:vertical}
 .field-error{color:#8a1c1c;font-size:13px;margin:0}
 fieldset{border:0;margin:0 0 14px;padding:0}

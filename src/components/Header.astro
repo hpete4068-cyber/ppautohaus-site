@@ -1,9 +1,16 @@
 ---
-const nav = [['Stock','/stock'],['Sell & Consign','/#sell'],['Sourcing','/#source'],['Services','/#services'],['Contact','/contact']];
+const nav = [
+  ['Stock', '/stock'],
+  ['Sold', '/sold'],
+  ['Sell & Consign', '/#sell'],
+  ['Sourcing', '/#source'],
+  ['Services', '/#services'],
+  ['Contact', '/contact'],
+];
 ---
 <header class="hdr">
   <div class="wrap row">
-    <a href="/" class="mark" aria-label="Peters Prestige Autohaus, home">Peters Prestige <em>Autohaus</em></a>
+    <a href="/" class="mark" aria-label="Peters Prestige Autohaus, home">Peters Prestige <span>Autohaus</span></a>
     <nav class="desk" aria-label="Primary"><ul>{nav.map(([l,h]) => <li><a href={h}>{l}</a></li>)}</ul></nav>
     <details class="mob">
       <summary aria-label="Menu"><span></span><span></span></summary>
@@ -14,8 +21,8 @@ const nav = [['Stock','/stock'],['Sell & Consign','/#sell'],['Sourcing','/#sourc
 <style>
 .hdr{border-bottom:1px solid var(--line);background:var(--ivory);position:sticky;top:0;z-index:10}
 .row{display:flex;align-items:center;justify-content:space-between;min-height:72px}
-.mark{font:500 24px/1 var(--serif);text-decoration:none} .mark em{font-style:italic;color:var(--accent)}
-ul{list-style:none;margin:0;padding:0;display:flex;gap:32px}
+.mark{font:500 24px/1 var(--serif);text-decoration:none;font-style:normal} .mark span{color:var(--accent);font-style:normal}
+ul{list-style:none;margin:0;padding:0;display:flex;gap:22px}
 nav a{text-decoration:none;font:500 13px var(--sans);letter-spacing:.08em;text-transform:uppercase}
 nav a:hover{color:var(--accent)}
 .mob{display:none}

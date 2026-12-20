@@ -1,0 +1,682 @@
+[
+  {
+    "slug": "lamborghini-huracan-evo",
+    "title": "Lamborghini Huracan Evo",
+    "year": null,
+    "make": "Lamborghini",
+    "model": "Huracan Evo",
+    "category": "Supercar",
+    "image": "/images/sold/lamborghini-huracan-evo.webp",
+    "sortOrder": 1
+  },
+  {
+    "slug": "ferrari-portofino",
+    "title": "Ferrari Portofino",
+    "year": null,
+    "make": "Ferrari",
+    "model": "Portofino",
+    "category": "Supercar",
+    "image": "/images/sold/ferrari-portofino.webp",
+    "sortOrder": 2
+  },
+  {
+    "slug": "ferrari-testarossa",
+    "title": "Ferrari Testarossa",
+    "year": null,
+    "make": "Ferrari",
+    "model": "Testarossa",
+    "category": "Classic Supercar",
+    "image": "/images/sold/ferrari-testarossa.webp",
+    "sortOrder": 3
+  },
+  {
+    "slug": "porsche-911-turbo-s",
+    "title": "Porsche 911 Turbo S",
+    "year": null,
+    "make": "Porsche",
+    "model": "911 Turbo S",
+    "category": "Supercar",
+    "image": "/images/sold/porsche-911-turbo-s.webp",
+    "sortOrder": 4
+  },
+  {
+    "slug": "aston-martin-db11",
+    "title": "Aston Martin DB11",
+    "year": null,
+    "make": "Aston Martin",
+    "model": "DB11",
+    "category": "Prestige",
+    "image": "/images/sold/aston-martin-db11.webp",
+    "sortOrder": 5
+  },
+  {
+    "slug": "aston-martin-db9",
+    "title": "Aston Martin DB9",
+    "year": null,
+    "make": "Aston Martin",
+    "model": "DB9",
+    "category": "Prestige",
+    "image": "/images/sold/aston-martin-db9.webp",
+    "sortOrder": 6
+  },
+  {
+    "slug": "2022-porsche-911-carrera-gts",
+    "title": "2022 Porsche 911 Carrera GTS",
+    "year": 2022,
+    "make": "Porsche",
+    "model": "911 Carrera GTS",
+    "category": "Performance",
+    "image": "/images/sold/2022-porsche-911-carrera-gts.webp",
+    "sortOrder": 7
+  },
+  {
+    "slug": "porsche-718-spyder-rod-collection",
+    "title": "Porsche 718 Spyder (Rod Collection)",
+    "year": null,
+    "make": "Porsche",
+    "model": "718 Spyder",
+    "category": "Performance",
+    "image": "/images/sold/porsche-718-spyder-rod-collection.webp",
+    "sortOrder": 8
+  },
+  {
+    "slug": "porsche-911-carrera",
+    "title": "Porsche 911 Carrera",
+    "year": null,
+    "make": "Porsche",
+    "model": "911 Carrera",
+    "category": "Performance",
+    "image": "/images/sold/porsche-911-carrera.webp",
+    "sortOrder": 9
+  },
+  {
+    "slug": "porsche-911-carrera-gts-rod-collection",
+    "title": "Porsche 911 Carrera GTS (Rod Collection)",
+    "year": null,
+    "make": "Porsche",
+    "model": "911 Carrera GTS",
+    "category": "Performance",
+    "image": "/images/sold/porsche-911-carrera-gts-rod-collection.webp",
+    "sortOrder": 10
+  },
+  {
+    "slug": "porsche-911-carrera-t-rod-collection",
+    "title": "Porsche 911 Carrera T (Rod Collection)",
+    "year": null,
+    "make": "Porsche",
+    "model": "911 Carrera T",
+    "category": "Performance",
+    "image": "/images/sold/porsche-911-carrera-t-rod-collection.webp",
+    "sortOrder": 11
+  },
+  {
+    "slug": "audi-r8",
+    "title": "Audi R8",
+    "year": null,
+    "make": "Audi",
+    "model": "R8",
+    "category": "Supercar",
+    "image": "/images/sold/audi-r8.webp",
+    "sortOrder": 12
+  },
+  {
+    "slug": "audi-r8-melbourne",
+    "title": "Audi R8",
+    "year": null,
+    "make": "Audi",
+    "model": "R8",
+    "category": "Supercar",
+    "image": "/images/sold/audi-r8-melbourne.webp",
+    "sortOrder": 13
+  },
+  {
+    "slug": "audi-r8-gen-2",
+    "title": "Audi R8 (Gen 2)",
+    "year": null,
+    "make": "Audi",
+    "model": "R8",
+    "category": "Supercar",
+    "image": "/images/sold/audi-r8-gen-2.webp",
+    "sortOrder": 14
+  },
+  {
+    "slug": "audi-r8-v10",
+    "title": "Audi R8 V10",
+    "year": null,
+    "make": "Audi",
+    "model": "R8 V10",
+    "category": "Supercar",
+    "image": "/images/sold/audi-r8-v10.webp",
+    "sortOrder": 15
+  },
+  {
+    "slug": "bentley-bentayga",
+    "title": "Bentley Bentayga",
+    "year": null,
+    "make": "Bentley",
+    "model": "Bentayga",
+    "category": "Luxury SUV",
+    "image": "/images/sold/bentley-bentayga.webp",
+    "sortOrder": 16
+  },
+  {
+    "slug": "bentley-continental-r",
+    "title": "Bentley Continental R",
+    "year": null,
+    "make": "Bentley",
+    "model": "Continental R",
+    "category": "Classic Luxury",
+    "image": "/images/sold/bentley-continental-r.webp",
+    "sortOrder": 17
+  },
+  {
+    "slug": "lotus-emira",
+    "title": "Lotus Emira",
+    "year": null,
+    "make": "Lotus",
+    "model": "Emira",
+    "category": "Performance",
+    "image": "/images/sold/lotus-emira.webp",
+    "sortOrder": 18
+  },
+  {
+    "slug": "ford-mustang-shelby",
+    "title": "Ford Mustang Shelby",
+    "year": null,
+    "make": "Ford",
+    "model": "Mustang Shelby",
+    "category": "Performance",
+    "image": "/images/sold/ford-mustang-shelby.webp",
+    "sortOrder": 19
+  },
+  {
+    "slug": "jaguar-f-type-svr",
+    "title": "Jaguar F-Type SVR",
+    "year": null,
+    "make": "Jaguar",
+    "model": "F-Type SVR",
+    "category": "Performance",
+    "image": "/images/sold/jaguar-f-type-svr.webp",
+    "sortOrder": 20
+  },
+  {
+    "slug": "mercedes-amg-s63",
+    "title": "Mercedes-AMG S 63",
+    "year": null,
+    "make": "Mercedes-AMG",
+    "model": "S 63",
+    "category": "Prestige",
+    "image": "/images/sold/mercedes-amg-s63.webp",
+    "sortOrder": 21
+  },
+  {
+    "slug": "mercedes-amg-sl63",
+    "title": "Mercedes-AMG SL 63",
+    "year": null,
+    "make": "Mercedes-AMG",
+    "model": "SL 63",
+    "category": "Performance",
+    "image": "/images/sold/mercedes-amg-sl63.webp",
+    "sortOrder": 22
+  },
+  {
+    "slug": "audi-rs4-avant",
+    "title": "Audi RS 4 Avant",
+    "year": null,
+    "make": "Audi",
+    "model": "RS 4 Avant",
+    "category": "Performance",
+    "image": "/images/sold/audi-rs4-avant.webp",
+    "sortOrder": 23
+  },
+  {
+    "slug": "audi-rs6-avant",
+    "title": "Audi RS 6 Avant",
+    "year": null,
+    "make": "Audi",
+    "model": "RS 6 Avant",
+    "category": "Performance",
+    "image": "/images/sold/audi-rs6-avant.webp",
+    "sortOrder": 24
+  },
+  {
+    "slug": "bmw-i8",
+    "title": "BMW i8",
+    "year": null,
+    "make": "BMW",
+    "model": "i8",
+    "category": "Supercar",
+    "image": "/images/sold/bmw-i8.webp",
+    "sortOrder": 25
+  },
+  {
+    "slug": "bmw-m3-e90",
+    "title": "BMW M3 (E90)",
+    "year": null,
+    "make": "BMW",
+    "model": "M3",
+    "category": "Performance",
+    "image": "/images/sold/bmw-m3-e90.webp",
+    "sortOrder": 26
+  },
+  {
+    "slug": "bmw-m3-touring-frozen",
+    "title": "BMW M3 Touring",
+    "year": null,
+    "make": "BMW",
+    "model": "M3 Touring",
+    "category": "Performance",
+    "image": "/images/sold/bmw-m3-touring-frozen.webp",
+    "sortOrder": 27
+  },
+  {
+    "slug": "bmw-m4",
+    "title": "BMW M4",
+    "year": null,
+    "make": "BMW",
+    "model": "M4",
+    "category": "Performance",
+    "image": "/images/sold/bmw-m4.webp",
+    "sortOrder": 28
+  },
+  {
+    "slug": "bmw-m5",
+    "title": "BMW M5",
+    "year": null,
+    "make": "BMW",
+    "model": "M5",
+    "category": "Performance",
+    "image": "/images/sold/bmw-m5.webp",
+    "sortOrder": 29
+  },
+  {
+    "slug": "jaguar-xk",
+    "title": "Jaguar XK",
+    "year": null,
+    "make": "Jaguar",
+    "model": "XK",
+    "category": "Prestige",
+    "image": "/images/sold/jaguar-xk.webp",
+    "sortOrder": 30
+  },
+  {
+    "slug": "maserati-ghibli",
+    "title": "Maserati Ghibli",
+    "year": null,
+    "make": "Maserati",
+    "model": "Ghibli",
+    "category": "Prestige",
+    "image": "/images/sold/maserati-ghibli.webp",
+    "sortOrder": 31
+  },
+  {
+    "slug": "maserati-quattroporte-white",
+    "title": "Maserati Quattroporte",
+    "year": null,
+    "make": "Maserati",
+    "model": "Quattroporte",
+    "category": "Prestige",
+    "image": "/images/sold/maserati-quattroporte-white.webp",
+    "sortOrder": 32
+  },
+  {
+    "slug": "maserati-quattroporte",
+    "title": "Maserati Quattroporte",
+    "year": null,
+    "make": "Maserati",
+    "model": "Quattroporte",
+    "category": "Prestige",
+    "image": "/images/sold/maserati-quattroporte.webp",
+    "sortOrder": 33
+  },
+  {
+    "slug": "maserati-quattroporte-blue",
+    "title": "Maserati Quattroporte",
+    "year": null,
+    "make": "Maserati",
+    "model": "Quattroporte",
+    "category": "Prestige",
+    "image": "/images/sold/maserati-quattroporte-blue.webp",
+    "sortOrder": 34
+  },
+  {
+    "slug": "mercedes-amg-a45-s",
+    "title": "Mercedes-AMG A45 S",
+    "year": null,
+    "make": "Mercedes-AMG",
+    "model": "A45 S",
+    "category": "Performance",
+    "image": "/images/sold/mercedes-amg-a45-s.webp",
+    "sortOrder": 35
+  },
+  {
+    "slug": "mercedes-amg-c43",
+    "title": "Mercedes-AMG C 43",
+    "year": null,
+    "make": "Mercedes-AMG",
+    "model": "C 43",
+    "category": "Performance",
+    "image": "/images/sold/mercedes-amg-c43.webp",
+    "sortOrder": 36
+  },
+  {
+    "slug": "mercedes-amg-c63",
+    "title": "Mercedes-AMG C 63",
+    "year": null,
+    "make": "Mercedes-AMG",
+    "model": "C 63",
+    "category": "Performance",
+    "image": "/images/sold/mercedes-amg-c63.webp",
+    "sortOrder": 37
+  },
+  {
+    "slug": "mercedes-amg-e63",
+    "title": "Mercedes-AMG E 63",
+    "year": null,
+    "make": "Mercedes-AMG",
+    "model": "E 63",
+    "category": "Performance",
+    "image": "/images/sold/mercedes-amg-e63.webp",
+    "sortOrder": 38
+  },
+  {
+    "slug": "mercedes-amg-eqe53",
+    "title": "Mercedes-AMG EQE 53",
+    "year": null,
+    "make": "Mercedes-AMG",
+    "model": "EQE 53",
+    "category": "Performance",
+    "image": "/images/sold/mercedes-amg-eqe53.webp",
+    "sortOrder": 39
+  },
+  {
+    "slug": "mercedes-amg-glc63",
+    "title": "Mercedes-AMG GLC 63",
+    "year": null,
+    "make": "Mercedes-AMG",
+    "model": "GLC 63",
+    "category": "Performance SUV",
+    "image": "/images/sold/mercedes-amg-glc63.webp",
+    "sortOrder": 40
+  },
+  {
+    "slug": "mercedes-amg-glc63-s",
+    "title": "Mercedes-AMG GLC 63 S",
+    "year": null,
+    "make": "Mercedes-AMG",
+    "model": "GLC 63 S",
+    "category": "Performance SUV",
+    "image": "/images/sold/mercedes-amg-glc63-s.webp",
+    "sortOrder": 41
+  },
+  {
+    "slug": "lexus-lx600",
+    "title": "Lexus LX 600",
+    "year": null,
+    "make": "Lexus",
+    "model": "LX 600",
+    "category": "Luxury SUV",
+    "image": "/images/sold/lexus-lx600.webp",
+    "sortOrder": 42
+  },
+  {
+    "slug": "mercedes-benz-eqs-suv",
+    "title": "Mercedes-Benz EQS SUV",
+    "year": null,
+    "make": "Mercedes-Benz",
+    "model": "EQS SUV",
+    "category": "Luxury SUV",
+    "image": "/images/sold/mercedes-benz-eqs-suv.webp",
+    "sortOrder": 43
+  },
+  {
+    "slug": "mercedes-benz-gls",
+    "title": "Mercedes-Benz GLS",
+    "year": null,
+    "make": "Mercedes-Benz",
+    "model": "GLS",
+    "category": "Luxury SUV",
+    "image": "/images/sold/mercedes-benz-gls.webp",
+    "sortOrder": 44
+  },
+  {
+    "slug": "mercedes-benz-s500-coupe",
+    "title": "Mercedes-Benz S 500 Coupe",
+    "year": null,
+    "make": "Mercedes-Benz",
+    "model": "S 500 Coupe",
+    "category": "Prestige",
+    "image": "/images/sold/mercedes-benz-s500-coupe.webp",
+    "sortOrder": 45
+  },
+  {
+    "slug": "mercedes-benz-s-class",
+    "title": "Mercedes-Benz S-Class",
+    "year": null,
+    "make": "Mercedes-Benz",
+    "model": "S-Class",
+    "category": "Prestige",
+    "image": "/images/sold/mercedes-benz-s-class.webp",
+    "sortOrder": 46
+  },
+  {
+    "slug": "mercedes-benz-s-class-silver",
+    "title": "Mercedes-Benz S-Class",
+    "year": null,
+    "make": "Mercedes-Benz",
+    "model": "S-Class",
+    "category": "Prestige",
+    "image": "/images/sold/mercedes-benz-s-class-silver.webp",
+    "sortOrder": 47
+  },
+  {
+    "slug": "porsche-cayenne-white",
+    "title": "Porsche Cayenne",
+    "year": null,
+    "make": "Porsche",
+    "model": "Cayenne",
+    "category": "Performance SUV",
+    "image": "/images/sold/porsche-cayenne-white.webp",
+    "sortOrder": 48
+  },
+  {
+    "slug": "porsche-cayenne",
+    "title": "Porsche Cayenne",
+    "year": null,
+    "make": "Porsche",
+    "model": "Cayenne",
+    "category": "Performance SUV",
+    "image": "/images/sold/porsche-cayenne.webp",
+    "sortOrder": 49
+  },
+  {
+    "slug": "porsche-macan-gts",
+    "title": "Porsche Macan GTS",
+    "year": null,
+    "make": "Porsche",
+    "model": "Macan GTS",
+    "category": "Performance SUV",
+    "image": "/images/sold/porsche-macan-gts.webp",
+    "sortOrder": 50
+  },
+  {
+    "slug": "porsche-macan-gts-black",
+    "title": "Porsche Macan GTS",
+    "year": null,
+    "make": "Porsche",
+    "model": "Macan GTS",
+    "category": "Performance SUV",
+    "image": "/images/sold/porsche-macan-gts-black.webp",
+    "sortOrder": 51
+  },
+  {
+    "slug": "porsche-macan-s",
+    "title": "Porsche Macan S",
+    "year": null,
+    "make": "Porsche",
+    "model": "Macan S",
+    "category": "Performance SUV",
+    "image": "/images/sold/porsche-macan-s.webp",
+    "sortOrder": 52
+  },
+  {
+    "slug": "range-rover-autobiography",
+    "title": "Range Rover Autobiography",
+    "year": null,
+    "make": "Land Rover",
+    "model": "Range Rover Autobiography",
+    "category": "Luxury SUV",
+    "image": "/images/sold/range-rover-autobiography.webp",
+    "sortOrder": 53
+  },
+  {
+    "slug": "range-rover-sport",
+    "title": "Range Rover Sport",
+    "year": null,
+    "make": "Land Rover",
+    "model": "Range Rover Sport",
+    "category": "Luxury SUV",
+    "image": "/images/sold/range-rover-sport.webp",
+    "sortOrder": 54
+  },
+  {
+    "slug": "audi-s4",
+    "title": "Audi S4",
+    "year": null,
+    "make": "Audi",
+    "model": "S4",
+    "category": "Performance",
+    "image": "/images/sold/audi-s4.webp",
+    "sortOrder": 55
+  },
+  {
+    "slug": "audi-sq7",
+    "title": "Audi SQ7",
+    "year": null,
+    "make": "Audi",
+    "model": "SQ7",
+    "category": "Performance SUV",
+    "image": "/images/sold/audi-sq7.webp",
+    "sortOrder": 56
+  },
+  {
+    "slug": "bmw-suv",
+    "title": "BMW SUV",
+    "year": null,
+    "make": "BMW",
+    "model": "SUV",
+    "category": "SUV",
+    "image": "/images/sold/bmw-suv.webp",
+    "sortOrder": 57
+  },
+  {
+    "slug": "bmw-x5",
+    "title": "BMW X5",
+    "year": null,
+    "make": "BMW",
+    "model": "X5",
+    "category": "Luxury SUV",
+    "image": "/images/sold/bmw-x5.webp",
+    "sortOrder": 58
+  },
+  {
+    "slug": "ford-focus-rs",
+    "title": "Ford Focus RS",
+    "year": null,
+    "make": "Ford",
+    "model": "Focus RS",
+    "category": "Performance",
+    "image": "/images/sold/ford-focus-rs.webp",
+    "sortOrder": 59
+  },
+  {
+    "slug": "land-rover-defender",
+    "title": "Land Rover Defender",
+    "year": null,
+    "make": "Land Rover",
+    "model": "Defender",
+    "category": "Luxury SUV",
+    "image": "/images/sold/land-rover-defender.webp",
+    "sortOrder": 60
+  },
+  {
+    "slug": "mercedes-benz-190e",
+    "title": "Mercedes-Benz 190E",
+    "year": null,
+    "make": "Mercedes-Benz",
+    "model": "190E",
+    "category": "Classic",
+    "image": "/images/sold/mercedes-benz-190e.webp",
+    "sortOrder": 61
+  },
+  {
+    "slug": "mercedes-benz-glb-300",
+    "title": "Mercedes-Benz GLB 300",
+    "year": null,
+    "make": "Mercedes-Benz",
+    "model": "GLB 300",
+    "category": "SUV",
+    "image": "/images/sold/mercedes-benz-glb-300.webp",
+    "sortOrder": 62
+  },
+  {
+    "slug": "mercedes-benz-glc-220d",
+    "title": "Mercedes-Benz GLC 220 d",
+    "year": null,
+    "make": "Mercedes-Benz",
+    "model": "GLC 220 d",
+    "category": "SUV",
+    "image": "/images/sold/mercedes-benz-glc-220d.webp",
+    "sortOrder": 63
+  },
+  {
+    "slug": "ford-f-150",
+    "title": "Ford F-150",
+    "year": null,
+    "make": "Ford",
+    "model": "F-150",
+    "category": "Ute",
+    "image": "/images/sold/ford-f-150.webp",
+    "sortOrder": 64
+  },
+  {
+    "slug": "ford-f-250",
+    "title": "Ford F-250",
+    "year": null,
+    "make": "Ford",
+    "model": "F-250",
+    "category": "Ute",
+    "image": "/images/sold/ford-f-250.webp",
+    "sortOrder": 65
+  },
+  {
+    "slug": "nissan-navara-pro-4x-warrior",
+    "title": "Nissan Navara PRO-4X Warrior",
+    "year": null,
+    "make": "Nissan",
+    "model": "Navara PRO-4X Warrior",
+    "category": "Ute",
+    "image": "/images/sold/nissan-navara-pro-4x-warrior.webp",
+    "sortOrder": 66
+  },
+  {
+    "slug": "toyota-corolla",
+    "title": "Toyota Corolla",
+    "year": null,
+    "make": "Toyota",
+    "model": "Corolla",
+    "category": "Hatch",
+    "image": "/images/sold/toyota-corolla.webp",
+    "sortOrder": 67
+  },
+  {
+    "slug": "toyota-landcruiser-prado",
+    "title": "Toyota LandCruiser Prado",
+    "year": null,
+    "make": "Toyota",
+    "model": "LandCruiser Prado",
+    "category": "4WD",
+    "image": "/images/sold/toyota-landcruiser-prado.webp",
+    "sortOrder": 68
+  }
+]

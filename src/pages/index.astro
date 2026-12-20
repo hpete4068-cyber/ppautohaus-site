@@ -3,14 +3,16 @@ import Base from '../layouts/Base.astro';
 import CarCard from '../components/CarCard.astro';
 import Photo from '../components/Photo.astro';
 import SellForm from '../components/SellForm.astro';
+import SoldCard from '../components/SoldCard.astro';
 import { getStock } from '../lib/stock';
 import { SAMPLE_SHOTS } from '../lib/sample-photos';
 import { SITE } from '../lib/site';
 import { dealerSchema } from '../lib/schema';
+import { getFeaturedSold, SOLD_COUNT, SOLD_MAKE_COUNT } from '../lib/sold';
 const stock = await getStock();
 const featured = stock.filter(c => c.status !== 'sold').slice(0, 3);
 const usingSample = stock.some(c => c.isSample);
-const sold = ['1987 Ferrari Testarossa','2019 Aston Martin DB11','2020 Lamborghini Huracán EVO','1993 Bentley Continental R Coupe','2024 Porsche 911 Turbo S','1998 Aston Martin DB7'];
+const soldFeatured = getFeaturedSold(6);
 const steps = [
   { n:'01', t:'Enquire', d:'Tell us the rego, or the make, model and year, and how to reach you.' },
   { n:'02', t:'Appraisal', d:'We look at the car with you. Confidential, and obligation-free.' },
@@ -22,9 +24,15 @@ const paths = [
   { id:'consign', k:'02', t:'Sell & Consign', d:'We buy prestige, luxury, classic and supercars Australia-wide, and we consign them for clients who would rather we present the car.', cta:'Start an appraisal', h:'#sell', image:'path-sell', w:2400, h:1350, alt:'White classic Ferrari facing the camera, the kind of car we buy and consign.' },
   { id:'source', k:'03', t:'Source', d:'Looking for a specific vehicle? We search our network across Australia to a tailored brief.', cta:'Start a brief', h:'/contact', image:'path-source', w:2400, h:1350, alt:'White classic Ferrari from the rear three-quarter, the kind of car we can search for.' },
 ];
+const stats = [
+  { n: String(SOLD_COUNT), l: 'Cars sold' },
+  { n: String(SOLD_MAKE_COUNT), l: 'Marques handled' },
+  { n: '4076', l: 'Darra, Brisbane' },
+  { n: SITE.licenceNumber, l: 'Dealer licence' },
+];
 ---
 <Base title="Peters Prestige Autohaus | Prestige, Classic & Supercar Specialist, Brisbane"
-  description="Brisbane-based specialist buying and selling prestige, luxury, classic and supercars Australia-wide. Sales, consignment, sourcing, storage and detailing."
+  description="Brisbane-based specialist in Darra QLD 4076, buying and selling prestige, luxury, classic and supercars Australia-wide. Sales, consignment, sourcing, storage and detailing."
   schema={dealerSchema}>
   <section class="hero" id="sell">
     <div class="wrap hero-grid">
@@ -44,12 +52,22 @@ const paths = [
       <div class="hero-form"><SellForm /></div>
     </div>
   </section>
+  <section class="stats" aria-label="Peters Prestige Autohaus at a glance">
+    <div class="wrap stats-grid">
+      {stats.map(stat => (
+        <div>
+          <p class="stat-figure">{stat.n}</p>
+          <p class="stat-label">{stat.l}</p>
+        </div>
+      ))}
+    </div>
+  </section>
   <section class="section how" id="how-it-works" aria-labelledby="how-title">
     <div class="wrap">
       <p class="eyebrow">How it works</p>
       <h2 id="how-title">From enquiry to settlement</h2>
       <ol class="how-grid">
-        {steps.map(step => <li><span>{step.n}</span><h3>{step.t}</h3><p>{step.d}</p></li>)}
+        {steps.map(step => <li><span class="stat-num">{step.n}</span><h3>{step.t}</h3><p>{step.d}</p></li>)}
       </ol>
     </div>
   </section>
@@ -76,10 +94,17 @@ const paths = [
       <div class="cars">{featured.map(car => <CarCard car={car} shots={car.isSample ? SAMPLE_SHOTS[car.id] : undefined} />)}</div>
     </div>
   </section>
-  <section class="section" id="sold">
-    <div class="wrap sold">
-      <div><p class="eyebrow">Track record</p><h2>Recently bought &amp; sold</h2><p class="muted">A selection of cars that have passed through our hands.</p></div>
-      <ul>{sold.map(s => <li>{s}</li>)}</ul>
+  <section class="section sold-home" id="sold">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Track record</p>
+          <h2>Sold stock</h2>
+          <p class="muted">Flagship supercars and prestige cars from the <span class="stat-num">{SOLD_COUNT}</span> vehicles we have bought and sold.</p>
+        </div>
+        <a href="/sold">View all <span class="stat-num">{SOLD_COUNT}</span> sold vehicles →</a>
+      </div>
+      <div class="sold-grid">{soldFeatured.map(car => <SoldCard car={car} featured />)}</div>
     </div>
   </section>
   <section id="services" class="section svc">
@@ -118,8 +143,8 @@ const paths = [
   <section class="cta">
     <div class="wrap cta-in">
       <h2>Buying, selling or searching?</h2>
-      <p>By appointment. Speak directly with us.</p>
-      <div class="ctas"><a class="btn btn-primary" href={SITE.phoneHref}>Call {SITE.phone}</a><a class="btn light" href={`mailto:${SITE.email}`}>Email us</a></div>
+      <p>By appointment in Darra, Brisbane. Speak directly with us.</p>
+      <div class="ctas"><a class="btn btn-primary" href={SITE.phoneHref}>Call <span class="stat-num">{SITE.phone}</span></a><a class="btn light" href={`mailto:${SITE.email}`}>Email us</a></div>
     </div>
   </section>
 </Base>
@@ -128,8 +153,12 @@ const paths = [
 #sold{scroll-margin-top:80px}
 .hero-grid{display:grid;grid-template-columns:1fr;gap:28px;align-items:start}
 .hero-media{margin:0;order:2}
-.hero-media figcaption{margin-top:12px;color:var(--muted);font-size:14px}
+.hero-media figcaption{margin-top:12px;color:var(--muted);font-size:14px;font-style:normal}
 .hero-form{order:1}
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper);margin-top:clamp(28px,5vw,56px)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:28px;padding-bottom:28px}
+.stat-figure{margin:0;font:500 clamp(32px,4vw,48px)/1 var(--serif);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.02em}
+.stat-label{margin:8px 0 0;font:500 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .how{padding-bottom:0}
 .how-grid{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:8px 0 0;padding:28px 0 0;border-top:1px solid var(--ink)}
 .how-grid span{font:500 13px var(--sans);color:var(--muted);letter-spacing:.08em}
@@ -141,12 +170,11 @@ const paths = [
 .path p{color:var(--ink-2)} .path a{font:500 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--accent)}
 .k{font:500 13px var(--sans);color:var(--muted);display:block;margin-bottom:24px}
 .stock{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.head{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px} .head a{font-size:14px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px} .head a{font-size:14px;white-space:nowrap}
 .note{font-size:14px;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.sold{display:grid;grid-template-columns:1fr 1.3fr;gap:56px} .muted{color:var(--muted)}
-.sold ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
-.sold li{font:400 26px/1.2 var(--serif);padding:16px 0;border-bottom:1px solid var(--line)}
+.cars,.sold-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.sold-home{background:var(--ivory)}
+.muted{color:var(--muted);max-width:52ch}
 .svc{padding-top:0} .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;border-top:1px solid var(--line);padding-top:32px}
 .svc-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
 .svc a{color:var(--accent);font-size:14px}
@@ -157,7 +185,9 @@ const paths = [
   .hero-media,.hero-form{order:0}
 }
 @media (max-width:860px){
-  .how-grid,.paths,.cars,.sold,.svc-grid{grid-template-columns:1fr;gap:28px}
+  .how-grid,.paths,.cars,.sold-grid,.svc-grid,.stats-grid{grid-template-columns:1fr;gap:28px}
   .path,.path+.path{padding:28px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .head{flex-direction:column;align-items:start}
+  .stats-grid{grid-template-columns:1fr 1fr}
 }
 </style>
